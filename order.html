@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Оформить заказ — ООО «ЭлитПоставка»</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Geologica:wght@300;400;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="logo">
+      <span class="logo-icon">&#9670;</span>
+      <div class="logo-text">
+        <span class="logo-main">ЭЛИТПОСТАВКА</span>
+        <span class="logo-sub">ООО</span>
+      </div>
+    </a>
+    <nav class="nav">
+      <a href="index.html" class="nav-link">Главная</a>
+      <a href="catalog.html" class="nav-link">Каталог</a>
+      <a href="about.html" class="nav-link">О компании</a>
+      <a href="contacts.html" class="nav-link">Контакты</a>
+    </nav>
+    <a href="order.html" class="btn-header active-btn">Оформить заказ</a>
+    <button class="burger" id="burger" aria-label="Меню">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html" class="nav-link">Главная</a>
+    <a href="catalog.html" class="nav-link">Каталог</a>
+    <a href="about.html" class="nav-link">О компании</a>
+    <a href="contacts.html" class="nav-link">Контакты</a>
+    <a href="order.html" class="nav-link">Оформить заказ</a>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="container">
+    <div class="breadcrumb"><a href="index.html">Главная</a> <span>/</span> Оформить заказ</div>
+    <h1 class="page-title">Оформить заказ</h1>
+    <p class="page-desc">Заполните форму — мы свяжемся с вами в течение рабочего дня для уточнения деталей</p>
+  </div>
+</section>
+
+<section class="order-section section">
+  <div class="container">
+    <div class="order-layout">
+
+      <form class="order-form" id="orderForm" novalidate>
+        <h2 class="form-title">Данные заявки</h2>
+
+        <div class="form-group">
+          <label for="name">Ваше имя <span class="req">*</span></label>
+          <input type="text" id="name" name="name" placeholder="Иван Иванов" required/>
+        </div>
+
+        <div class="form-group">
+          <label for="phone">Телефон <span class="req">*</span></label>
+          <input type="tel" id="phone" name="phone" placeholder="+7 (___) ___-__-__" required/>
+        </div>
+
+        <div class="form-group">
+          <label for="product">Товар <span class="req">*</span></label>
+          <select id="product" name="product" required>
+            <option value="" disabled selected>— Выберите товар —</option>
+            <option value="keramzit">Керамзит — 12 500 ₽/т</option>
+            <option value="ao">Пламенный уголь АО — 13 000 ₽/т</option>
+            <option value="am">Орешек АМ — 14 500 ₽/т</option>
+            <option value="as">Семечка АС — 14 000 ₽/т</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="quantity">Количество (тонн) <span class="req">*</span></label>
+          <input type="number" id="quantity" name="quantity" placeholder="например, 5" min="1" required/>
+        </div>
+
+        <div class="form-group">
+          <label for="address">Адрес доставки</label>
+          <input type="text" id="address" name="address" placeholder="г. Симферополь, ул. Примерная, 1"/>
+        </div>
+
+        <div class="form-group">
+          <label for="comment">Комментарий</label>
+          <textarea id="comment" name="comment" rows="4" placeholder="Дополнительная информация, пожелания..."></textarea>
+        </div>
+
+        <button type="submit" class="btn-primary btn-full">Отправить заявку</button>
+        <p class="form-note">Нажимая кнопку, вы соглашаетесь на обработку персональных данных</p>
+      </form>
+
+      <div class="order-sidebar">
+        <div class="order-info-block">
+          <h3>Как это работает</h3>
+          <div class="order-steps">
+            <div class="order-step">
+              <span class="step-num">1</span>
+              <div>
+                <strong>Оставьте заявку</strong>
+                <p>Заполните форму или позвоните нам</p>
+              </div>
+            </div>
+            <div class="order-step">
+              <span class="step-num">2</span>
+              <div>
+                <strong>Подтверждение</strong>
+                <p>Мы свяжемся с вами и уточним детали заказа</p>
+              </div>
+            </div>
+            <div class="order-step">
+              <span class="step-num">3</span>
+              <div>
+                <strong>Договор и оплата</strong>
+                <p>Оформляем документы и согласовываем условия</p>
+              </div>
+            </div>
+            <div class="order-step">
+              <span class="step-num">4</span>
+              <div>
+                <strong>Доставка</strong>
+                <p>Привозим товар на ваш объект в оговорённые сроки</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="order-contact-block">
+          <p class="ocb-label">Или позвоните нам напрямую</p>
+          <a href="tel:+79788117880" class="order-phone">+7 978 811-78-80</a>
+          <p class="ocb-address">
+            Республика Крым,<br/>
+            г. Симферополь, ул. Кубанская, 27
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- SUCCESS MESSAGE (hidden) -->
+<div class="success-overlay" id="successOverlay">
+  <div class="success-box">
+    <div class="success-icon">&#10003;</div>
+    <h2>Заявка отправлена!</h2>
+    <p>Мы свяжемся с вами в течение рабочего дня.<br/>Спасибо за обращение в ООО «ЭлитПоставка».</p>
+    <a href="index.html" class="btn-primary">На главную</a>
+  </div>
+</div>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">&#9670;</span>
+        <div class="logo-text">
+          <span class="logo-main">ЭЛИТПОСТАВКА</span>
+          <span class="logo-sub">ООО</span>
+        </div>
+      </a>
+      <p class="footer-slogan">Надёжный поставщик строительных материалов и топлива в Крыму</p>
+    </div>
+    <div class="footer-nav">
+      <h4>Навигация</h4>
+      <a href="index.html">Главная</a>
+      <a href="catalog.html">Каталог</a>
+      <a href="about.html">О компании</a>
+      <a href="contacts.html">Контакты</a>
+    </div>
+    <div class="footer-contacts">
+      <h4>Контакты</h4>
+      <a href="tel:+79788117880" class="footer-phone">+7 978 811-78-80</a>
+      <address>
+        Республика Крым,<br/>
+        г. Симферополь,<br/>
+        ул. Кубанская, 27
+      </address>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="container">
+      <span>© 2025 ООО «ЭлитПоставка». Все права защищены.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>

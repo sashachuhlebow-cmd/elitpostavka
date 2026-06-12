@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ООО «ЭлитПоставка» — Уголь и керамзит в Крыму</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Geologica:wght@300;400;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- NAV -->
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="logo">
+      <span class="logo-icon">&#9670;</span>
+      <div class="logo-text">
+        <span class="logo-main">ЭЛИТПОСТАВКА</span>
+        <span class="logo-sub">ООО</span>
+      </div>
+    </a>
+    <nav class="nav">
+      <a href="index.html" class="nav-link active">Главная</a>
+      <a href="catalog.html" class="nav-link">Каталог</a>
+      <a href="about.html" class="nav-link">О компании</a>
+      <a href="contacts.html" class="nav-link">Контакты</a>
+    </nav>
+    <a href="order.html" class="btn-header">Оформить заказ</a>
+    <button class="burger" id="burger" aria-label="Меню">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html" class="nav-link active">Главная</a>
+    <a href="catalog.html" class="nav-link">Каталог</a>
+    <a href="about.html" class="nav-link">О компании</a>
+    <a href="contacts.html" class="nav-link">Контакты</a>
+    <a href="order.html" class="nav-link">Оформить заказ</a>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg-text">УГОЛЬ</div>
+  <div class="container hero-content">
+    <div class="hero-badge">Республика Крым · Симферополь</div>
+    <h1 class="hero-title">Поставка угля<br/><span>и керамзита</span><br/>оптом</h1>
+    <p class="hero-desc">Антрацит высшего качества и строительный керамзит с доставкой по Крыму. Работаем с физическими и юридическими лицами.</p>
+    <div class="hero-actions">
+      <a href="catalog.html" class="btn-primary">Смотреть каталог</a>
+      <a href="order.html" class="btn-outline">Оформить заказ</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat">
+        <span class="stat-num">4</span>
+        <span class="stat-label">вида продукции</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat">
+        <span class="stat-num">от 12 500 ₽</span>
+        <span class="stat-label">за тонну</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat">
+        <span class="stat-num">Крым</span>
+        <span class="stat-label">доставка</span>
+      </div>
+    </div>
+  </div>
+  <div class="hero-scroll-hint">
+    <span>Прокрутите вниз</span>
+    <div class="scroll-arrow"></div>
+  </div>
+</section>
+
+<!-- PRODUCTS PREVIEW -->
+<section class="products-preview section">
+  <div class="container">
+    <div class="section-head">
+      <span class="section-label">Наша продукция</span>
+      <h2 class="section-title">Что мы поставляем</h2>
+    </div>
+    <div class="products-grid">
+
+      <a href="catalog.html#keramzit" class="product-card">
+        <div class="product-img-wrap">
+          <img src="keramzit.webp" alt="Керамзит" loading="lazy"/>
+          <div class="product-overlay"></div>
+          <span class="product-tag">Строительный</span>
+        </div>
+        <div class="product-info">
+          <h3>Керамзит</h3>
+          <p>Лёгкий пористый материал для строительства и теплоизоляции</p>
+          <div class="product-price">12 500 ₽ / тонна</div>
+        </div>
+      </a>
+
+      <a href="catalog.html#ao" class="product-card">
+        <div class="product-img-wrap">
+          <img src="ugol_ao.webp" alt="Антрацит АО" loading="lazy"/>
+          <div class="product-overlay"></div>
+          <span class="product-tag">Антрацит</span>
+        </div>
+        <div class="product-info">
+          <h3>Пламенный уголь АО</h3>
+          <p>Крупный орех, высокая теплоотдача, минимум золы</p>
+          <div class="product-price">13 000 ₽ / тонна</div>
+        </div>
+      </a>
+
+      <a href="catalog.html#am" class="product-card">
+        <div class="product-img-wrap">
+          <img src="oreshek.webp" alt="Антрацит АМ" loading="lazy"/>
+          <div class="product-overlay"></div>
+          <span class="product-tag">Антрацит</span>
+        </div>
+        <div class="product-info">
+          <h3>Орешек АМ</h3>
+          <p>Средняя фракция, идеальна для котельного оборудования</p>
+          <div class="product-price">14 500 ₽ / тонна</div>
+        </div>
+      </a>
+
+      <a href="catalog.html#as" class="product-card">
+        <div class="product-img-wrap">
+          <img src="semechka.webp" alt="Антрацит АС" loading="lazy"/>
+          <div class="product-overlay"></div>
+          <span class="product-tag">Антрацит</span>
+        </div>
+        <div class="product-info">
+          <h3>Семечка АС</h3>
+          <p>Мелкая фракция, подходит для котлов с автоподачей</p>
+          <div class="product-price">14 000 ₽ / тонна</div>
+        </div>
+      </a>
+
+    </div>
+    <div class="section-cta">
+      <a href="catalog.html" class="btn-primary">Весь каталог</a>
+    </div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section class="why section section-dark">
+  <div class="container">
+    <div class="section-head">
+      <span class="section-label">Преимущества</span>
+      <h2 class="section-title">Почему выбирают нас</h2>
+    </div>
+    <div class="why-grid">
+      <div class="why-card">
+        <div class="why-icon">01</div>
+        <h3>Прямые поставки</h3>
+        <p>Работаем без посредников, поэтому наши цены — одни из лучших в Крыму</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">02</div>
+        <h3>Сертифицированная продукция</h3>
+        <p>Вся продукция соответствует ГОСТ и сопровождается необходимой документацией</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">03</div>
+        <h3>Доставка по Крыму</h3>
+        <p>Организуем доставку до вашего объекта на всей территории полуострова</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">04</div>
+        <h3>Оптовые объёмы</h3>
+        <p>Принимаем заказы от 1 тонны, работаем с крупными строительными объектами</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA STRIP -->
+<section class="cta-strip">
+  <div class="container cta-inner">
+    <div>
+      <h2>Готовы сделать заказ?</h2>
+      <p>Свяжитесь с нами или оформите заявку онлайн прямо сейчас</p>
+    </div>
+    <div class="cta-actions">
+      <a href="tel:+79788117880" class="btn-primary">+7 978 811-78-80</a>
+      <a href="order.html" class="btn-outline">Онлайн-заявка</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">&#9670;</span>
+        <div class="logo-text">
+          <span class="logo-main">ЭЛИТПОСТАВКА</span>
+          <span class="logo-sub">ООО</span>
+        </div>
+      </a>
+      <p class="footer-slogan">Надёжный поставщик строительных материалов и топлива в Крыму</p>
+    </div>
+    <div class="footer-nav">
+      <h4>Навигация</h4>
+      <a href="index.html">Главная</a>
+      <a href="catalog.html">Каталог</a>
+      <a href="about.html">О компании</a>
+      <a href="contacts.html">Контакты</a>
+      <a href="order.html">Оформить заказ</a>
+    </div>
+    <div class="footer-contacts">
+      <h4>Контакты</h4>
+      <a href="tel:+79788117880" class="footer-phone">+7 978 811-78-80</a>
+      <address>
+        Республика Крым,<br/>
+        г. Симферополь,<br/>
+        ул. Кубанская, 27
+      </address>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="container">
+      <span>© 2025 ООО «ЭлитПоставка». Все права защищены.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>

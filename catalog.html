@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Каталог — ООО «ЭлитПоставка»</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Geologica:wght@300;400;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="logo">
+      <span class="logo-icon">&#9670;</span>
+      <div class="logo-text">
+        <span class="logo-main">ЭЛИТПОСТАВКА</span>
+        <span class="logo-sub">ООО</span>
+      </div>
+    </a>
+    <nav class="nav">
+      <a href="index.html" class="nav-link">Главная</a>
+      <a href="catalog.html" class="nav-link active">Каталог</a>
+      <a href="about.html" class="nav-link">О компании</a>
+      <a href="contacts.html" class="nav-link">Контакты</a>
+    </nav>
+    <a href="order.html" class="btn-header">Оформить заказ</a>
+    <button class="burger" id="burger" aria-label="Меню">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html" class="nav-link">Главная</a>
+    <a href="catalog.html" class="nav-link active">Каталог</a>
+    <a href="about.html" class="nav-link">О компании</a>
+    <a href="contacts.html" class="nav-link">Контакты</a>
+    <a href="order.html" class="nav-link">Оформить заказ</a>
+  </div>
+</header>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+  <div class="container">
+    <div class="breadcrumb"><a href="index.html">Главная</a> <span>/</span> Каталог</div>
+    <h1 class="page-title">Каталог продукции</h1>
+    <p class="page-desc">Весь ассортимент ООО «ЭлитПоставка» — уголь антрацит трёх фракций и строительный керамзит</p>
+  </div>
+</section>
+
+<!-- CATALOG ITEMS -->
+<section class="catalog-section section">
+  <div class="container">
+
+    <!-- KERAMZIT -->
+    <div class="catalog-item" id="keramzit">
+      <div class="catalog-item-img">
+        <img src="keramzit.webp" alt="Керамзит"/>
+        <div class="catalog-item-badge">Строительный материал</div>
+      </div>
+      <div class="catalog-item-body">
+        <div class="catalog-item-num">01</div>
+        <h2>Керамзит</h2>
+        <p class="catalog-desc">Керамзит — лёгкий пористый заполнитель, получаемый обжигом легкоплавких глин. Широко применяется как теплоизоляционный и конструктивный материал в строительстве.</p>
+        <div class="specs-table">
+          <div class="spec-row">
+            <span class="spec-name">Насыпная плотность</span>
+            <span class="spec-val">250–600 кг/м³</span>
+          </div>
+          <div class="spec-row">
+            <span class="spec-name">Фракция</span>
+            <span class="spec-val">5–40 мм</span>
+          </div>
+          <div class="spec-row">
+            <span class="spec-name">Прочность</span>
+            <span class="spec-val">П75–П350</span>
+          </div>
+          <div class="spec-row">
+            <span class="spec-name">Водопоглощение</span>
+            <span class="spec-val">не более 15%</span>
+          </div>
+        </div>
+        <div class="catalog-item-footer">
+          <div class="big-price">12 500 ₽ <span>/ тонна</span></div>
+          <a href="order.html?product=keramzit" class="btn-primary">Заказать</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="catalog-divider"></div>
+
+    <!-- AO -->
+    <div class="catalog-item reverse" id="ao">
+      <div class="catalog-item-img">
+        <img src="ugol_ao.webp" alt="Антрацит АО"/>
+        <div class="catalog-item-badge">Антрацит · Пламенный</div>
+      </div>
+      <div class="catalog-item-body">
+        <div class="catalog-item-num">02</div>
+        <h2>Пламенный уголь АО</h2>
+        <p class="catalog-desc">Антрацит марки АО (орех крупный) — самый высококалорийный вид твёрдого топлива. Отличается минимальным содержанием влаги и золы, длительным горением.</p>
+        <div class="specs-table">
+          <div class="spec-row">
+            <span class="spec-name">Фракция</span>
+            <span class="spec-val">25–100 мм</span>
+          </div>
+          <div class="spec-row">
+            <span class="spec-name">Теплотворность</span>
+            <span class="spec-val">7 400–7 800 ккал/кг</span>
+          </div>
+          <div class="spec-row">
+            <span class="spec-name">Зольность</span>
+            <span class="spec-val">не более 8%</span>
+          </div>
+          <div class="spec-row">
+            <span class="spec-name">Влажность</span>
+            <span class="spec-val">не более 6%</span>
+          </div>
+        </div>
+        <div class="catalog-item-footer">
+          <div class="big-price">13 000 ₽ <span>/ тонна</span></div>
+          <a href="order.html?product=ao" class="btn-primary">Заказать</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="catalog-divider"></div>
+
+    <!-- AM -->
+    <div class="catalog-item" id="am">
+      <div class="catalog-item-img">
+        <img src="oreshek.webp" alt="Антрацит АМ"/>
+        <div class="catalog-item-badge">Антрацит · Орешек</div>
+      </div>
+      <div class="catalog-item-body">
+        <div class="catalog-item-num">03</div>
+        <h2>Орешек АМ</h2>
+        <p class="catalog-desc">Антрацит марки АМ (орех средний) — оптимальная фракция для промышленных и бытовых котлов. Хорошо горит, даёт стабильное пламя и высокую теплоотдачу.</p>
+        <div class="specs-table">
+          <div class="spec-row">
+            <span class="spec-name">Фракция</span>
+            <span class="spec-val">13–25 мм</span>
+          </div>
+          <div class="spec-row">
+            <span class="spec-name">Теплотворность</span>
+            <span class="spec-val">7 200–7 600 ккал/кг</span>
+          </div>
+          <div class="spec-row">
+            <span class="spec-name">Зольность</span>
+            <span class="spec-val">не более 9%</span>
+          </div>
+          <div class="spec-row">
+            <span class="spec-name">Влажность</span>
+            <span class="spec-val">не более 6%</span>
+          </div>
+        </div>
+        <div class="catalog-item-footer">
+          <div class="big-price">14 500 ₽ <span>/ тонна</span></div>
+          <a href="order.html?product=am" class="btn-primary">Заказать</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="catalog-divider"></div>
+
+    <!-- AS -->
+    <div class="catalog-item reverse" id="as">
+      <div class="catalog-item-img">
+        <img src="semechka.webp" alt="Антрацит АС"/>
+        <div class="catalog-item-badge">Антрацит · Семечка</div>
+      </div>
+      <div class="catalog-item-body">
+        <div class="catalog-item-num">04</div>
+        <h2>Семечка АС</h2>
+        <p class="catalog-desc">Антрацит марки АС (семечка) — мелкая фракция для котлов с автоматической подачей топлива. Подходит для промышленных котельных с механизированной загрузкой.</p>
+        <div class="specs-table">
+          <div class="spec-row">
+            <span class="spec-name">Фракция</span>
+            <span class="spec-val">6–13 мм</span>
+          </div>
+          <div class="spec-row">
+            <span class="spec-name">Теплотворность</span>
+            <span class="spec-val">7 000–7 400 ккал/кг</span>
+          </div>
+          <div class="spec-row">
+            <span class="spec-name">Зольность</span>
+            <span class="spec-val">не более 10%</span>
+          </div>
+          <div class="spec-row">
+            <span class="spec-name">Влажность</span>
+            <span class="spec-val">не более 6%</span>
+          </div>
+        </div>
+        <div class="catalog-item-footer">
+          <div class="big-price">14 000 ₽ <span>/ тонна</span></div>
+          <a href="order.html?product=as" class="btn-primary">Заказать</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- CTA STRIP -->
+<section class="cta-strip">
+  <div class="container cta-inner">
+    <div>
+      <h2>Нужна консультация по выбору?</h2>
+      <p>Позвоните нам — поможем подобрать подходящую продукцию под ваши задачи</p>
+    </div>
+    <div class="cta-actions">
+      <a href="tel:+79788117880" class="btn-primary">+7 978 811-78-80</a>
+      <a href="order.html" class="btn-outline">Онлайн-заявка</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">&#9670;</span>
+        <div class="logo-text">
+          <span class="logo-main">ЭЛИТПОСТАВКА</span>
+          <span class="logo-sub">ООО</span>
+        </div>
+      </a>
+      <p class="footer-slogan">Надёжный поставщик строительных материалов и топлива в Крыму</p>
+    </div>
+    <div class="footer-nav">
+      <h4>Навигация</h4>
+      <a href="index.html">Главная</a>
+      <a href="catalog.html">Каталог</a>
+      <a href="about.html">О компании</a>
+      <a href="contacts.html">Контакты</a>
+      <a href="order.html">Оформить заказ</a>
+    </div>
+    <div class="footer-contacts">
+      <h4>Контакты</h4>
+      <a href="tel:+79788117880" class="footer-phone">+7 978 811-78-80</a>
+      <address>
+        Республика Крым,<br/>
+        г. Симферополь,<br/>
+        ул. Кубанская, 27
+      </address>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="container">
+      <span>© 2025 ООО «ЭлитПоставка». Все права защищены.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
